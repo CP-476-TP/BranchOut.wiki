@@ -11,8 +11,8 @@ Started working on:
 
 ### Future Work
 
-*Submit Milestone #1
-*Proceed with project and repo initialization
-*Discuss tools and frameworks to use in production.
+* Submit Milestone #1
+* Proceed with project and repo initialization
+* Discuss tools and frameworks to use in production.
 
 
