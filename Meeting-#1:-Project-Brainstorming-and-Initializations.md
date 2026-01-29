@@ -1,4 +1,3 @@
-# Meeting #1: Project Brainstorming and Initializations 
 25/01/2026 6:30 PM to 7:45 PM
 ### Participants: 
 Kevin Ly, 
