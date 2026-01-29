@@ -4,10 +4,15 @@ Kevin Ly, Omar El-Baytam, Aaron Dip
 
 ### Discussions
 
-Started working on wireframes, database schema, and completed written Milestone #1 requirements.
+Started working on:
+* wireframes, 
+* database schema, 
+* and completed written Milestone #1 requirements.
 
 ### Future Work
 
-Submit Milestone #1 and proceed with project and repo initialization, discuss tools and frameworks to use in production.
+*Submit Milestone #1
+*Proceed with project and repo initialization
+*Discuss tools and frameworks to use in production.
 
 
