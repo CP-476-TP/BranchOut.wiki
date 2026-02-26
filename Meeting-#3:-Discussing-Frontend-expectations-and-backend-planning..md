@@ -11,8 +11,8 @@ Started working on:
 
 ### New Ideas:
 * Instead of allowing users to view other accounts, clicking on a users profile picture will open their GitHub README.md
+* Use Lucia Auth for authentication and use GitHub OAuth, Discord OAuth, and Gitlab OAuth
 
 ### Future Work
 
 * Database schema and Entity-Relationship Diagram
-
