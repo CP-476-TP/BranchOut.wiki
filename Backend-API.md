@@ -2,24 +2,30 @@ This is some documentation for the Back-end API regarding routes, how to use the
 
 ## Project
 
-**POST** /api/project/create
+**POST** /project/create
 
-**GET** /api/project/{project_id}
+**DELETE** /project/delete
 
-**GET** /api/projects/{user_id}
+**GET** /project/:id
 
-**GET** /api/project/{page_id}
+**GET** /project/byUser
+
+**GET** /project/byPage
 
 ## User
 
-**POST** /api/user/create
+**POST** /user/create
 
-**GET** /api/user/settings/
+**DELETE** /user/delete
 
-**POST** /api/user/settings/
+**GET** /user/settings
 
-**GET** /api/user/{user_id}
+**POST** /user/settings
+
+**GET** /user/:id
 
 ## Tags
 
-**GET** /api/tags
+**GET** /tag/allTags
+
+**GET** /tag/:id
